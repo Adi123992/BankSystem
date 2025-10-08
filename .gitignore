@@ -1,0 +1,15 @@
+# IntelliJ / Eclipse / IDE files
+.idea/
+*.iml
+*.class
+.settings/
+.classpath
+.project
+
+# Maven / build output
+target/
+*.log
+
+# Other OS / environment
+*.tmp
+.DS_Store
